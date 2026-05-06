@@ -1,0 +1,4513 @@
+{
+  "total_topics": 158,
+  "by_component": [
+    [
+      "NAVY",
+      75
+    ],
+    [
+      "USAF",
+      27
+    ],
+    [
+      "DARPA",
+      15
+    ],
+    [
+      "DLA",
+      10
+    ],
+    [
+      "CBD",
+      8
+    ],
+    [
+      "ARMY",
+      7
+    ],
+    [
+      "DHA",
+      5
+    ],
+    [
+      "SOCOM",
+      5
+    ],
+    [
+      "OSD",
+      4
+    ],
+    [
+      "DMEA",
+      1
+    ],
+    [
+      "DTRA",
+      1
+    ]
+  ],
+  "by_program": [
+    [
+      "SBIR",
+      134
+    ],
+    [
+      "STTR",
+      24
+    ]
+  ],
+  "by_status": [
+    [
+      "Open",
+      114
+    ],
+    [
+      "Pre-Release",
+      44
+    ]
+  ],
+  "by_solicitation": [
+    [
+      "26.BZ",
+      100
+    ],
+    [
+      "25.4",
+      23
+    ],
+    [
+      "26.TZ",
+      23
+    ],
+    [
+      "26.BX",
+      11
+    ],
+    [
+      "25.D",
+      1
+    ]
+  ],
+  "top_technology_areas": [
+    [
+      "None",
+      84
+    ],
+    [
+      "Materials",
+      17
+    ],
+    [
+      "Information Systems",
+      15
+    ],
+    [
+      "Bio Medical",
+      14
+    ],
+    [
+      "Electronics",
+      14
+    ],
+    [
+      "Sensors",
+      12
+    ],
+    [
+      "Chem Bio Defense",
+      12
+    ],
+    [
+      "Air Platform",
+      12
+    ],
+    [
+      "Human Systems",
+      8
+    ],
+    [
+      "Space Platforms",
+      8
+    ],
+    [
+      "Battlespace",
+      5
+    ],
+    [
+      "Nuclear",
+      5
+    ],
+    [
+      "Weapons",
+      2
+    ]
+  ],
+  "top_focus_areas": [
+    [
+      "Advanced Materials",
+      56
+    ],
+    [
+      "Sustainment & Logistics",
+      43
+    ],
+    [
+      "Integrated Sensing and Cyber",
+      37
+    ],
+    [
+      "Trusted AI and Autonomy",
+      30
+    ],
+    [
+      "Advanced Computing and Software",
+      29
+    ],
+    [
+      "Microelectronics",
+      29
+    ],
+    [
+      "Human-Machine Interfaces",
+      18
+    ],
+    [
+      "Nuclear",
+      15
+    ],
+    [
+      "Biotechnology",
+      12
+    ],
+    [
+      "Integrated Network Systems-of-Systems",
+      11
+    ],
+    [
+      "Space Technology",
+      11
+    ],
+    [
+      "Hypersonics",
+      10
+    ],
+    [
+      "Mission Readiness & Disaster Preparedness",
+      10
+    ],
+    [
+      "Directed Energy (DE)",
+      9
+    ],
+    [
+      "Quantum Science",
+      7
+    ],
+    [
+      "Military Operational Medicine",
+      6
+    ],
+    [
+      "FutureG",
+      3
+    ],
+    [
+      "Renewable Energy Generation and Storage",
+      3
+    ],
+    [
+      "Emerging Threat Reduction",
+      2
+    ],
+    [
+      "Advanced Infrastructure & Advanced Manufacturing",
+      1
+    ]
+  ],
+  "top_keywords": [
+    [
+      "artificial intelligence",
+      11
+    ],
+    [
+      "automation",
+      9
+    ],
+    [
+      "machine learning",
+      7
+    ],
+    [
+      "navigation",
+      5
+    ],
+    [
+      "manufacturing",
+      5
+    ],
+    [
+      "cybersecurity",
+      5
+    ],
+    [
+      "radio frequency",
+      5
+    ],
+    [
+      "ai/ml",
+      5
+    ],
+    [
+      "sensors",
+      5
+    ],
+    [
+      "robotics",
+      5
+    ],
+    [
+      "pleo",
+      5
+    ],
+    [
+      "diagnostics",
+      4
+    ],
+    [
+      "uas",
+      4
+    ],
+    [
+      "communications",
+      4
+    ],
+    [
+      "lidar",
+      4
+    ],
+    [
+      "additive manufacturing",
+      4
+    ],
+    [
+      "electronic warfare",
+      3
+    ],
+    [
+      "advanced manufacturing",
+      3
+    ],
+    [
+      "human-machine teaming",
+      3
+    ],
+    [
+      "canine",
+      3
+    ],
+    [
+      "sea",
+      3
+    ],
+    [
+      "electronics",
+      3
+    ],
+    [
+      "weapons",
+      3
+    ],
+    [
+      "sonar",
+      3
+    ],
+    [
+      "acoustic",
+      3
+    ],
+    [
+      "large language model",
+      3
+    ],
+    [
+      "mid-wave infrared",
+      3
+    ],
+    [
+      "imaging sensors",
+      3
+    ],
+    [
+      "radar",
+      2
+    ],
+    [
+      "antenna",
+      2
+    ],
+    [
+      "metamaterials",
+      2
+    ],
+    [
+      "portable",
+      2
+    ],
+    [
+      "maintenance",
+      2
+    ],
+    [
+      "position",
+      2
+    ],
+    [
+      "and timing (pnt)",
+      2
+    ],
+    [
+      "photonics",
+      2
+    ],
+    [
+      "modularity",
+      2
+    ],
+    [
+      "chemical",
+      2
+    ],
+    [
+      "microelectronics",
+      2
+    ],
+    [
+      "expeditionary manufacturing",
+      2
+    ]
+  ],
+  "top_title_objective_tokens": [
+    [
+      "develop",
+      117
+    ],
+    [
+      "that",
+      110
+    ],
+    [
+      "this",
+      89
+    ],
+    [
+      "will",
+      56
+    ],
+    [
+      "system",
+      52
+    ],
+    [
+      "systems",
+      48
+    ],
+    [
+      "technology",
+      43
+    ],
+    [
+      "space",
+      42
+    ],
+    [
+      "data",
+      41
+    ],
+    [
+      "objective",
+      36
+    ],
+    [
+      "environments",
+      36
+    ],
+    [
+      "demonstrate",
+      34
+    ],
+    [
+      "capabilities",
+      34
+    ],
+    [
+      "should",
+      33
+    ],
+    [
+      "are",
+      32
+    ],
+    [
+      "support",
+      32
+    ],
+    [
+      "can",
+      29
+    ],
+    [
+      "mission",
+      29
+    ],
+    [
+      "effort",
+      28
+    ],
+    [
+      "design",
+      28
+    ],
+    [
+      "autonomy",
+      28
+    ],
+    [
+      "technologies",
+      25
+    ],
+    [
+      "operational",
+      25
+    ],
+    [
+      "development",
+      25
+    ],
+    [
+      "capability",
+      25
+    ],
+    [
+      "integration",
+      24
+    ],
+    [
+      "manufacturing",
+      24
+    ],
+    [
+      "power",
+      24
+    ],
+    [
+      "platforms",
+      24
+    ],
+    [
+      "dow",
+      23
+    ],
+    [
+      "operations",
+      23
+    ],
+    [
+      "detection",
+      23
+    ],
+    [
+      "integrated",
+      23
+    ],
+    [
+      "proposed",
+      23
+    ],
+    [
+      "autonomous",
+      23
+    ],
+    [
+      "production",
+      22
+    ],
+    [
+      "force",
+      22
+    ],
+    [
+      "software",
+      22
+    ],
+    [
+      "platform",
+      21
+    ],
+    [
+      "control",
+      21
+    ],
+    [
+      "test",
+      20
+    ],
+    [
+      "research",
+      20
+    ],
+    [
+      "would",
+      20
+    ],
+    [
+      "enable",
+      20
+    ],
+    [
+      "innovative",
+      19
+    ],
+    [
+      "capable",
+      19
+    ],
+    [
+      "provide",
+      18
+    ],
+    [
+      "solutions",
+      18
+    ],
+    [
+      "military",
+      18
+    ],
+    [
+      "small",
+      18
+    ],
+    [
+      "seeks",
+      18
+    ],
+    [
+      "sensors",
+      18
+    ],
+    [
+      "environment",
+      18
+    ],
+    [
+      "prototype",
+      18
+    ],
+    [
+      "including",
+      18
+    ],
+    [
+      "applications",
+      18
+    ],
+    [
+      "reduce",
+      18
+    ],
+    [
+      "dla",
+      18
+    ],
+    [
+      "performance",
+      17
+    ],
+    [
+      "logistics",
+      17
+    ]
+  ],
+  "question_activity": {
+    "topics_with_questions": 66,
+    "total_questions": 429,
+    "top_topics_by_question_count": [
+      {
+        "topicCode": "SF25D-T1201",
+        "count": 47,
+        "title": "Adaptive and Intelligent Space (AIS)"
+      },
+      {
+        "topicCode": "SF254-D1201",
+        "count": 45,
+        "title": "Integrated S&T Insight and Co-Investment Decision Support Platform"
+      },
+      {
+        "topicCode": "ARM26BX01-NV002",
+        "count": 27,
+        "title": "Modular Payloads for UAS"
+      },
+      {
+        "topicCode": "A254-P050",
+        "count": 25,
+        "title": "Li-ion 6T Battery Focused Open Topic"
+      },
+      {
+        "topicCode": "CBD254-007",
+        "count": 18,
+        "title": "Integrated Deployable Microsensors for Chemical Detection"
+      },
+      {
+        "topicCode": "SF254-D1204",
+        "count": 15,
+        "title": "Secure Multi-Source Data Fusion Environment for pLEO Constellations"
+      },
+      {
+        "topicCode": "CBD254-009",
+        "count": 15,
+        "title": "OPEN TOPIC - Tactical CB Visualization"
+      },
+      {
+        "topicCode": "CBD254-006",
+        "count": 12,
+        "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+      },
+      {
+        "topicCode": "SF254-D1206",
+        "count": 11,
+        "title": "Knowledge-Guided Test and Evaluation Frameworks for proliferated Low Earth Orbit Constellations"
+      },
+      {
+        "topicCode": "SOC26BZ01-DV001",
+        "count": 10,
+        "title": "Compact UUV Borne LiDAR System"
+      },
+      {
+        "topicCode": "DON26BZ01-NV010",
+        "count": 10,
+        "title": "E-2D Large Language Model Entity (ELLMENT)"
+      },
+      {
+        "topicCode": "A254-049",
+        "count": 10,
+        "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+      },
+      {
+        "topicCode": "SF254-D1207",
+        "count": 9,
+        "title": "Affordable IR Sensors for Proliferated LEO Missile Tracking Constellation"
+      },
+      {
+        "topicCode": "DON26TZ01-NV008",
+        "count": 9,
+        "title": "Automated Software Test Generation and Augmentation for Improved Debloating"
+      },
+      {
+        "topicCode": "DON26BZ01-NV030",
+        "count": 9,
+        "title": "Artificial Intelligence and Machine Learning (AI/ML) for Additive Manufacturing (AM)"
+      },
+      {
+        "topicCode": "CBD254-011",
+        "count": 9,
+        "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+      },
+      {
+        "topicCode": "CBD254-008",
+        "count": 9,
+        "title": "Far Forward Manufacturing of CBRN Sensors"
+      },
+      {
+        "topicCode": "DMEA254-P001",
+        "count": 8,
+        "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+      },
+      {
+        "topicCode": "DAF26BZ01-NV008",
+        "count": 8,
+        "title": "Runtime Assured Autonomy"
+      },
+      {
+        "topicCode": "DON26BZ01-NV013",
+        "count": 7,
+        "title": "AI-Assisted Modernization and Optimization of Theater Mission Planning Center (TMPC) Software"
+      }
+    ]
+  },
+  "themes": {
+    "AI/Autonomy": {
+      "count": 151,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "A254-P050",
+          "title": "Li-ion 6T Battery Focused Open Topic"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "CBD254-010",
+          "title": "Shelf-Stable Nucleic Acid Synthesis Reagents for Field-Deployable Diagnostics"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "CBD254-012",
+          "title": "Microphysiological systems to Assess Pretreatment Immunogenicity and Efficacy (MAGPIE)"
+        },
+        {
+          "topicCode": "DAF26BX02-NV500",
+          "title": "Scalable Wide-Field-of-View Electro-Optical Payloads for GEO Space Domain Awareness"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV007",
+          "title": "CHORD - Collaborative Human Autonomy Operational Review"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV008",
+          "title": "Runtime Assured Autonomy"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV501",
+          "title": "Commercial-Derived Insights for Novel Tactical Surveillance, Reconnaissance, and Tracking (TacSRT) Capabilities"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV010",
+          "title": "Production of a High Purity Ceramic Powder"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV011",
+          "title": "Three axis stabilized environmentally sealed infrared search and track payload"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV013",
+          "title": "Modernization of Flash X-Ray Simulated Environments"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV014",
+          "title": "Creating a Mobile L-Band Linear Accelerator (LINAC)"
+        },
+        {
+          "topicCode": "DHA26BZ01-DV005",
+          "title": "Development of Small Molecules with Antifungal Properties for Safe Use in Human Patients (Direct to Phase II)"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV001",
+          "title": "Military Working Dog Whole Blood Product or Substitute"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV002",
+          "title": "Detection and Treatment of Traumatic Brain Injury in Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV003",
+          "title": "Environmental Exposure Detection Technologies and/or Decontamination Treatments for Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV001",
+          "title": "Domestic Production of Refractory Powders for Ultra-High Temperature Ceramics and Aerospace Alloys"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV002",
+          "title": "Novel and Highly Efficient Separation Methods for Critical Rare Earth Elements"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV004",
+          "title": "Enterprise Digital Thread with Mission-Aware Decision Intelligence Platform for DLA"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV006",
+          "title": "AI-Assisted RMF Pre-Adjudication for Research, Development, and Rapid Prototyping Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        }
+      ]
+    },
+    "Cyber/Security/Governance": {
+      "count": 66,
+      "topics": [
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV008",
+          "title": "Runtime Assured Autonomy"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV004",
+          "title": "Enterprise Digital Thread with Mission-Aware Decision Intelligence Platform for DLA"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV006",
+          "title": "AI-Assisted RMF Pre-Adjudication for Research, Development, and Rapid Prototyping Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV006",
+          "title": "High-Gain Directional Low-Frequency Sonobuoy Array"
+        },
+        {
+          "topicCode": "DON26BZ01-NV007",
+          "title": "Test and Alert System for Type 1 Encryption Device Hold-up Batteries (HUB)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV008",
+          "title": "Automated Expeditionary Airfield Assembly"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV010",
+          "title": "E-2D Large Language Model Entity (ELLMENT)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV013",
+          "title": "AI-Assisted Modernization and Optimization of Theater Mission Planning Center (TMPC) Software"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV020",
+          "title": "Auto-Focus Detection Capability for SONAR Systems"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV025",
+          "title": "Leveraging Machine Learning for Advanced Passive Sonar Tracking"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV039",
+          "title": "Reentry Test Body Telemetry Antenna"
+        },
+        {
+          "topicCode": "DON26BZ02-DV051",
+          "title": "DIRECT TO PHASE II: Resonant Cavity Infrared Detector Incorporating an Avalanche Photodiode Active Region"
+        },
+        {
+          "topicCode": "DON26BZ02-DV052",
+          "title": "DIRECT TO PHASE II: Non-tactical Replacement of AN/UYK-43 in a Laboratory Environment"
+        },
+        {
+          "topicCode": "DON26BZ02-DV053",
+          "title": "DIRECT TO PHASE II: Innovative Camera Technology for Advanced, Simultaneous Imaging in the Extended Short Wave and Mid Wave Infrared Bands"
+        },
+        {
+          "topicCode": "DON26BZ02-NV045",
+          "title": "Active Detection of Low-Observable Surface Targets through Electro-Optical Means"
+        },
+        {
+          "topicCode": "DON26BZ02-NV046",
+          "title": "High Frequency Omni-Directional Acoustic Sensor with Open Architecture Telemetry"
+        },
+        {
+          "topicCode": "DON26BZ02-NV047",
+          "title": "Rapid Range Determination of Airborne Targets in Complex Raid Scenarios"
+        },
+        {
+          "topicCode": "DON26BZ02-NV048",
+          "title": "Advanced Techniques for Enhanced Deep-Sea Object Detection and Localization for Towed Mine Countermeasures (MCM) Sonar"
+        },
+        {
+          "topicCode": "DON26BZ02-NV049",
+          "title": "Universal Submersible Logistics Deployment and Stowage Package"
+        },
+        {
+          "topicCode": "DON26BZ02-NV050",
+          "title": "Low-Cost Bottoming Seabed Nodes for Unmanned Underwater Vehicle (UUV) Support"
+        },
+        {
+          "topicCode": "DON26TZ01-NV007",
+          "title": "Novel Computing for Streaming Radio Frequency in Low Size, Weight and Power Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV008",
+          "title": "Automated Software Test Generation and Augmentation for Improved Debloating"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV017",
+          "title": "High Energy Laser Optically Rugged Maritime Beam Director Components & Subassemblies"
+        }
+      ]
+    },
+    "Space": {
+      "count": 66,
+      "topics": [
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "ARM26BX02-NV005",
+          "title": "Multifrequency Position, Navigation, and Timing (PNT) Antenna Solution"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "CBD254-010",
+          "title": "Shelf-Stable Nucleic Acid Synthesis Reagents for Field-Deployable Diagnostics"
+        },
+        {
+          "topicCode": "DAF26BX02-NV500",
+          "title": "Scalable Wide-Field-of-View Electro-Optical Payloads for GEO Space Domain Awareness"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV008",
+          "title": "Runtime Assured Autonomy"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV501",
+          "title": "Commercial-Derived Insights for Novel Tactical Surveillance, Reconnaissance, and Tracking (TacSRT) Capabilities"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV001",
+          "title": "Domestic Production of Refractory Powders for Ultra-High Temperature Ceramics and Aerospace Alloys"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV015",
+          "title": "Virtual Reality Model Walkthrough"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV020",
+          "title": "Auto-Focus Detection Capability for SONAR Systems"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV027",
+          "title": "Automated Ice Detection and Polar Navigation Tool (PolarNav)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26BZ01-NV039",
+          "title": "Reentry Test Body Telemetry Antenna"
+        },
+        {
+          "topicCode": "DON26BZ02-DV051",
+          "title": "DIRECT TO PHASE II: Resonant Cavity Infrared Detector Incorporating an Avalanche Photodiode Active Region"
+        },
+        {
+          "topicCode": "DON26BZ02-NV047",
+          "title": "Rapid Range Determination of Airborne Targets in Complex Raid Scenarios"
+        },
+        {
+          "topicCode": "DON26BZ02-NV050",
+          "title": "Low-Cost Bottoming Seabed Nodes for Unmanned Underwater Vehicle (UUV) Support"
+        },
+        {
+          "topicCode": "DON26TZ01-NV005",
+          "title": "Automatic Cable Tester"
+        },
+        {
+          "topicCode": "DON26TZ01-NV006",
+          "title": "Waste Heat Recovery"
+        },
+        {
+          "topicCode": "DON26TZ01-NV007",
+          "title": "Novel Computing for Streaming Radio Frequency in Low Size, Weight and Power Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV011",
+          "title": "Field Deployable Welding Technologies for In-Situ Repair of Thermoplastic Composites Components on Naval Aviation Platforms"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DON26TZ01-NV013",
+          "title": "Flexible Printed Thermoelectric Cooling Film"
+        }
+      ]
+    },
+    "RF/Comms/EW": {
+      "count": 141,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "A254-P050",
+          "title": "Li-ion 6T Battery Focused Open Topic"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "ARM26BX02-NV005",
+          "title": "Multifrequency Position, Navigation, and Timing (PNT) Antenna Solution"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "CBD254-010",
+          "title": "Shelf-Stable Nucleic Acid Synthesis Reagents for Field-Deployable Diagnostics"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "CBD254-012",
+          "title": "Microphysiological systems to Assess Pretreatment Immunogenicity and Efficacy (MAGPIE)"
+        },
+        {
+          "topicCode": "DAF26BX02-NV500",
+          "title": "Scalable Wide-Field-of-View Electro-Optical Payloads for GEO Space Domain Awareness"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV007",
+          "title": "CHORD - Collaborative Human Autonomy Operational Review"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV008",
+          "title": "Runtime Assured Autonomy"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV501",
+          "title": "Commercial-Derived Insights for Novel Tactical Surveillance, Reconnaissance, and Tracking (TacSRT) Capabilities"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV011",
+          "title": "Three axis stabilized environmentally sealed infrared search and track payload"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV013",
+          "title": "Modernization of Flash X-Ray Simulated Environments"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV014",
+          "title": "Creating a Mobile L-Band Linear Accelerator (LINAC)"
+        },
+        {
+          "topicCode": "DAF26TZ01-NV004",
+          "title": "Low-Cost, Phased Array Antennas for Collaborative Jamming in sUAS Swarms"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV001",
+          "title": "Military Working Dog Whole Blood Product or Substitute"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV002",
+          "title": "Detection and Treatment of Traumatic Brain Injury in Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV003",
+          "title": "Environmental Exposure Detection Technologies and/or Decontamination Treatments for Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV002",
+          "title": "Novel and Highly Efficient Separation Methods for Critical Rare Earth Elements"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV006",
+          "title": "AI-Assisted RMF Pre-Adjudication for Research, Development, and Rapid Prototyping Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        }
+      ]
+    },
+    "Sensing/ISR": {
+      "count": 89,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "A254-P050",
+          "title": "Li-ion 6T Battery Focused Open Topic"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "DAF26BX02-NV500",
+          "title": "Scalable Wide-Field-of-View Electro-Optical Payloads for GEO Space Domain Awareness"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV501",
+          "title": "Commercial-Derived Insights for Novel Tactical Surveillance, Reconnaissance, and Tracking (TacSRT) Capabilities"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV011",
+          "title": "Three axis stabilized environmentally sealed infrared search and track payload"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV001",
+          "title": "Military Working Dog Whole Blood Product or Substitute"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV002",
+          "title": "Novel and Highly Efficient Separation Methods for Critical Rare Earth Elements"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26BZ01-DV044",
+          "title": "DIRECT TO PHASE II: Advanced Damage Criticality Analysis"
+        },
+        {
+          "topicCode": "DON26BZ01-NV003",
+          "title": "High Clutter Virtual Objects for Modeling and Simulation"
+        },
+        {
+          "topicCode": "DON26BZ01-NV004",
+          "title": "Aircraft Formation Flight Control Technology for Heterogeneous Formation Flight"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV006",
+          "title": "High-Gain Directional Low-Frequency Sonobuoy Array"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV013",
+          "title": "AI-Assisted Modernization and Optimization of Theater Mission Planning Center (TMPC) Software"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV016",
+          "title": "Superconducting Magnetic Energy Storage (SMES) Power Interfaces"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV020",
+          "title": "Auto-Focus Detection Capability for SONAR Systems"
+        },
+        {
+          "topicCode": "DON26BZ01-NV021",
+          "title": "Robocasting Ceramic Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV024",
+          "title": "3D-Heterogeneously Integrated Photonic (HIP) Imaging Sensor"
+        },
+        {
+          "topicCode": "DON26BZ01-NV025",
+          "title": "Leveraging Machine Learning for Advanced Passive Sonar Tracking"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV027",
+          "title": "Automated Ice Detection and Polar Navigation Tool (PolarNav)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV029",
+          "title": "Low Cost Malleable Metastructure Adherents for Maritime Environments"
+        }
+      ]
+    },
+    "Materials/Manufacturing": {
+      "count": 46,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-010",
+          "title": "Shelf-Stable Nucleic Acid Synthesis Reagents for Field-Deployable Diagnostics"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV010",
+          "title": "Production of a High Purity Ceramic Powder"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DHA26BZ01-DV005",
+          "title": "Development of Small Molecules with Antifungal Properties for Safe Use in Human Patients (Direct to Phase II)"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV001",
+          "title": "Military Working Dog Whole Blood Product or Substitute"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV001",
+          "title": "Domestic Production of Refractory Powders for Ultra-High Temperature Ceramics and Aerospace Alloys"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV002",
+          "title": "Novel and Highly Efficient Separation Methods for Critical Rare Earth Elements"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-DV041",
+          "title": "DIRECT TO PHASE II: Domestic Production of Zirconium and Hafnium Metal Organic Precursors"
+        },
+        {
+          "topicCode": "DON26BZ01-DV043",
+          "title": "DIRECT TO PHASE II: Highly Loaded Grain in 2.75\" Form Factor"
+        },
+        {
+          "topicCode": "DON26BZ01-NV002",
+          "title": "Integrated Metal Ceramic Matrix for High Strength Steels"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV021",
+          "title": "Robocasting Ceramic Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV028",
+          "title": "Overlay/Bond Coatings that Resist Hot Corrosion in Navy Gas Turbines"
+        },
+        {
+          "topicCode": "DON26BZ01-NV029",
+          "title": "Low Cost Malleable Metastructure Adherents for Maritime Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV030",
+          "title": "Artificial Intelligence and Machine Learning (AI/ML) for Additive Manufacturing (AM)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV034",
+          "title": "Effects of Additive Loading on Electromagnetic Properties in 3D Printing"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26TZ01-NV002",
+          "title": "Modeling for Frontal Polymerization Curing Process"
+        },
+        {
+          "topicCode": "DON26TZ01-NV011",
+          "title": "Field Deployable Welding Technologies for In-Situ Repair of Thermoplastic Composites Components on Naval Aviation Platforms"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DON26TZ01-NV013",
+          "title": "Flexible Printed Thermoelectric Cooling Film"
+        },
+        {
+          "topicCode": "DON26TZ01-NV014",
+          "title": "Low Power Seawater Converter for Aircrew Survival"
+        },
+        {
+          "topicCode": "DON26TZ01-NV017",
+          "title": "High Energy Laser Optically Rugged Maritime Beam Director Components & Subassemblies"
+        },
+        {
+          "topicCode": "DON26TZ01-NV018",
+          "title": "Production of Norbornadiene"
+        },
+        {
+          "topicCode": "DON26TZ02-NV020",
+          "title": "Submarine Top-side Anti-Slip Anti-Foulant"
+        },
+        {
+          "topicCode": "DON26TZ02-NV021",
+          "title": "Colloidal Nanocrystals for Improved Mid-Wave Infrared Imaging"
+        },
+        {
+          "topicCode": "DPA26BZ01-NV002",
+          "title": "Photonic-electronic Panels Integration (PEPI)"
+        },
+        {
+          "topicCode": "DPA26BZ02-DV010",
+          "title": "Low Resource Computing"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV005",
+          "title": "Spreaders for Microsystems with Advanced Thermal Resilience (SMART)"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV008",
+          "title": "TEMPERATURE-HARDENED ELECTRONICS FOR RELIABLE MISSION-CRITICAL APPLICATIONS (THERMAL)"
+        },
+        {
+          "topicCode": "DPA26TZ01-NV001",
+          "title": "MEDICAL SWARM ROBOTICS FOR EXTRACTION AND LIFE-SAVING INTERVENTIONS"
+        },
+        {
+          "topicCode": "SF254-D1207",
+          "title": "Affordable IR Sensors for Proliferated LEO Missile Tracking Constellation"
+        },
+        {
+          "topicCode": "SOC26BZ01-DV002",
+          "title": "IRONWALKER"
+        }
+      ]
+    },
+    "Bio/Medical": {
+      "count": 26,
+      "topics": [
+        {
+          "topicCode": "A254-P050",
+          "title": "Li-ion 6T Battery Focused Open Topic"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "CBD254-010",
+          "title": "Shelf-Stable Nucleic Acid Synthesis Reagents for Field-Deployable Diagnostics"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "CBD254-012",
+          "title": "Microphysiological systems to Assess Pretreatment Immunogenicity and Efficacy (MAGPIE)"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV014",
+          "title": "Creating a Mobile L-Band Linear Accelerator (LINAC)"
+        },
+        {
+          "topicCode": "DHA26BZ01-DV005",
+          "title": "Development of Small Molecules with Antifungal Properties for Safe Use in Human Patients (Direct to Phase II)"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV001",
+          "title": "Military Working Dog Whole Blood Product or Substitute"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV002",
+          "title": "Detection and Treatment of Traumatic Brain Injury in Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV003",
+          "title": "Environmental Exposure Detection Technologies and/or Decontamination Treatments for Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26TZ01-NV001",
+          "title": "Thermally Tolerant Optical Fire Detectors"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV003",
+          "title": "SWiFT: Smart Whole Blood Field Transfusion system"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV004",
+          "title": "Extremity Platform for On-demand Surgical Implantation and Tissue Integration with Osteochondral Neogenesis"
+        },
+        {
+          "topicCode": "DPA26BZ01-NP001",
+          "title": "Broadening Availability of Regimens for K-9s (BARK) - Open Topic"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV005",
+          "title": "Spreaders for Microsystems with Advanced Thermal Resilience (SMART)"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV006",
+          "title": "Nanopore Bioelectronics for Next Generation Proteomics"
+        },
+        {
+          "topicCode": "DPA26TZ01-NV001",
+          "title": "MEDICAL SWARM ROBOTICS FOR EXTRACTION AND LIFE-SAVING INTERVENTIONS"
+        },
+        {
+          "topicCode": "DTRA254-P005",
+          "title": "Novel Technologies for CWMD and Related Threats - Open Topic"
+        },
+        {
+          "topicCode": "HR0011SB20254-15",
+          "title": "Unbiased Behavioral Discovery Platforms"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        }
+      ]
+    },
+    "Logistics/Operations": {
+      "count": 48,
+      "topics": [
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV501",
+          "title": "Commercial-Derived Insights for Novel Tactical Surveillance, Reconnaissance, and Tracking (TacSRT) Capabilities"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV001",
+          "title": "Domestic Production of Refractory Powders for Ultra-High Temperature Ceramics and Aerospace Alloys"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV002",
+          "title": "Novel and Highly Efficient Separation Methods for Critical Rare Earth Elements"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV004",
+          "title": "Enterprise Digital Thread with Mission-Aware Decision Intelligence Platform for DLA"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV006",
+          "title": "AI-Assisted RMF Pre-Adjudication for Research, Development, and Rapid Prototyping Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV008",
+          "title": "Automated Expeditionary Airfield Assembly"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV016",
+          "title": "Superconducting Magnetic Energy Storage (SMES) Power Interfaces"
+        },
+        {
+          "topicCode": "DON26BZ01-NV018",
+          "title": "Lightweight Beaching Ramp for Ships"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV021",
+          "title": "Robocasting Ceramic Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV031",
+          "title": "Tele-Operated/Autonomous Mechatronic Vehicle Kits for Use In Mixed Disaster Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV036",
+          "title": "Solid-Fuel Rotating Detonation Ramjet (SF-RDR) for High-Speed Propulsion"
+        },
+        {
+          "topicCode": "DON26BZ02-NV047",
+          "title": "Rapid Range Determination of Airborne Targets in Complex Raid Scenarios"
+        },
+        {
+          "topicCode": "DON26BZ02-NV049",
+          "title": "Universal Submersible Logistics Deployment and Stowage Package"
+        },
+        {
+          "topicCode": "DON26BZ02-NV050",
+          "title": "Low-Cost Bottoming Seabed Nodes for Unmanned Underwater Vehicle (UUV) Support"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV014",
+          "title": "Low Power Seawater Converter for Aircrew Survival"
+        },
+        {
+          "topicCode": "DON26TZ01-NV018",
+          "title": "Production of Norbornadiene"
+        },
+        {
+          "topicCode": "DON26TZ02-NV020",
+          "title": "Submarine Top-side Anti-Slip Anti-Foulant"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV003",
+          "title": "SWiFT: Smart Whole Blood Field Transfusion system"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        },
+        {
+          "topicCode": "OSW26BZ02-DV003",
+          "title": "Generative AI for Secure Workflow Automation and Compliance"
+        },
+        {
+          "topicCode": "SF254-D1201",
+          "title": "Integrated S&T Insight and Co-Investment Decision Support Platform"
+        },
+        {
+          "topicCode": "SF254-D1204",
+          "title": "Secure Multi-Source Data Fusion Environment for pLEO Constellations"
+        },
+        {
+          "topicCode": "SF254-D1207",
+          "title": "Affordable IR Sensors for Proliferated LEO Missile Tracking Constellation"
+        }
+      ]
+    },
+    "Energy/Power": {
+      "count": 78,
+      "topics": [
+        {
+          "topicCode": "A254-P050",
+          "title": "Li-ion 6T Battery Focused Open Topic"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "ARM26BX02-NV005",
+          "title": "Multifrequency Position, Navigation, and Timing (PNT) Antenna Solution"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV011",
+          "title": "Three axis stabilized environmentally sealed infrared search and track payload"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV014",
+          "title": "Creating a Mobile L-Band Linear Accelerator (LINAC)"
+        },
+        {
+          "topicCode": "DAF26TZ01-NV004",
+          "title": "Low-Cost, Phased Array Antennas for Collaborative Jamming in sUAS Swarms"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV003",
+          "title": "Environmental Exposure Detection Technologies and/or Decontamination Treatments for Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26BZ01-NV001",
+          "title": "Amphibious Combat Vehicle (ACV) Maneuver Improvements"
+        },
+        {
+          "topicCode": "DON26BZ01-NV002",
+          "title": "Integrated Metal Ceramic Matrix for High Strength Steels"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV006",
+          "title": "High-Gain Directional Low-Frequency Sonobuoy Array"
+        },
+        {
+          "topicCode": "DON26BZ01-NV007",
+          "title": "Test and Alert System for Type 1 Encryption Device Hold-up Batteries (HUB)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV016",
+          "title": "Superconducting Magnetic Energy Storage (SMES) Power Interfaces"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV024",
+          "title": "3D-Heterogeneously Integrated Photonic (HIP) Imaging Sensor"
+        },
+        {
+          "topicCode": "DON26BZ01-NV025",
+          "title": "Leveraging Machine Learning for Advanced Passive Sonar Tracking"
+        },
+        {
+          "topicCode": "DON26BZ01-NV028",
+          "title": "Overlay/Bond Coatings that Resist Hot Corrosion in Navy Gas Turbines"
+        },
+        {
+          "topicCode": "DON26BZ01-NV029",
+          "title": "Low Cost Malleable Metastructure Adherents for Maritime Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV031",
+          "title": "Tele-Operated/Autonomous Mechatronic Vehicle Kits for Use In Mixed Disaster Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV032",
+          "title": "Automated Assessment and Adaptive Training for Simulated Fire Support Coordination"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26BZ01-NV037",
+          "title": "Synthetic Alkali Atom Vapor Density for Atom-Based Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV038",
+          "title": "High-power, Long Coherence Length Blue Laser"
+        },
+        {
+          "topicCode": "DON26BZ01-NV039",
+          "title": "Reentry Test Body Telemetry Antenna"
+        }
+      ]
+    },
+    "Simulation/Modeling/Test": {
+      "count": 46,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV013",
+          "title": "Modernization of Flash X-Ray Simulated Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-DV044",
+          "title": "DIRECT TO PHASE II: Advanced Damage Criticality Analysis"
+        },
+        {
+          "topicCode": "DON26BZ01-NV003",
+          "title": "High Clutter Virtual Objects for Modeling and Simulation"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV027",
+          "title": "Automated Ice Detection and Polar Navigation Tool (PolarNav)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV030",
+          "title": "Artificial Intelligence and Machine Learning (AI/ML) for Additive Manufacturing (AM)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV032",
+          "title": "Automated Assessment and Adaptive Training for Simulated Fire Support Coordination"
+        },
+        {
+          "topicCode": "DON26BZ01-NV033",
+          "title": "Applied Neuroanalytics for Optimization of Naval Training and Operational Readiness"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26BZ02-NV045",
+          "title": "Active Detection of Low-Observable Surface Targets through Electro-Optical Means"
+        },
+        {
+          "topicCode": "DON26TZ01-NV002",
+          "title": "Modeling for Frontal Polymerization Curing Process"
+        },
+        {
+          "topicCode": "DON26TZ01-NV009",
+          "title": "Robust Universal Adaptive Denoising Technology"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DON26TZ01-NV015",
+          "title": "Advancing Human Modeling Tools for Enhanced Performance and Survivability in Austere Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV016",
+          "title": "Nudging Behaviors for Better Sleep"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV003",
+          "title": "SWiFT: Smart Whole Blood Field Transfusion system"
+        },
+        {
+          "topicCode": "DPA26BZ01-NP001",
+          "title": "Broadening Availability of Regimens for K-9s (BARK) - Open Topic"
+        },
+        {
+          "topicCode": "HR0011SB20254-12",
+          "title": "Assessing Security of Encrypted Messaging Applications (ASEMA)"
+        },
+        {
+          "topicCode": "HR0011SB20254-15",
+          "title": "Unbiased Behavioral Discovery Platforms"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        },
+        {
+          "topicCode": "OSW26BZ02-DV004",
+          "title": "Game-Theoretic AI for Robust Course of Action (COA) Generation and Wargaming"
+        },
+        {
+          "topicCode": "SF254-D1205",
+          "title": "Technology Maturation to Support Commercial De-Orbit as a Service for pLEO Constellations"
+        },
+        {
+          "topicCode": "SF254-D1206",
+          "title": "Knowledge-Guided Test and Evaluation Frameworks for proliferated Low Earth Orbit Constellations"
+        },
+        {
+          "topicCode": "SF25D-T1201",
+          "title": "Adaptive and Intelligent Space (AIS)"
+        },
+        {
+          "topicCode": "SOC26BZ01-DV002",
+          "title": "IRONWALKER"
+        }
+      ]
+    }
+  },
+  "themes_refined": {
+    "AI/Autonomy": {
+      "count": 59,
+      "topics": [
+        {
+          "topicCode": "A254-P050",
+          "title": "Li-ion 6T Battery Focused Open Topic"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "DAF26BX02-NV500",
+          "title": "Scalable Wide-Field-of-View Electro-Optical Payloads for GEO Space Domain Awareness"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV007",
+          "title": "CHORD - Collaborative Human Autonomy Operational Review"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV008",
+          "title": "Runtime Assured Autonomy"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV004",
+          "title": "Enterprise Digital Thread with Mission-Aware Decision Intelligence Platform for DLA"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV006",
+          "title": "AI-Assisted RMF Pre-Adjudication for Research, Development, and Rapid Prototyping Environments"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26BZ01-NV008",
+          "title": "Automated Expeditionary Airfield Assembly"
+        },
+        {
+          "topicCode": "DON26BZ01-NV010",
+          "title": "E-2D Large Language Model Entity (ELLMENT)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV013",
+          "title": "AI-Assisted Modernization and Optimization of Theater Mission Planning Center (TMPC) Software"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV025",
+          "title": "Leveraging Machine Learning for Advanced Passive Sonar Tracking"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV027",
+          "title": "Automated Ice Detection and Polar Navigation Tool (PolarNav)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV030",
+          "title": "Artificial Intelligence and Machine Learning (AI/ML) for Additive Manufacturing (AM)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV031",
+          "title": "Tele-Operated/Autonomous Mechatronic Vehicle Kits for Use In Mixed Disaster Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV033",
+          "title": "Applied Neuroanalytics for Optimization of Naval Training and Operational Readiness"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26BZ02-NV049",
+          "title": "Universal Submersible Logistics Deployment and Stowage Package"
+        },
+        {
+          "topicCode": "DON26TZ01-NV001",
+          "title": "Thermally Tolerant Optical Fire Detectors"
+        },
+        {
+          "topicCode": "DON26TZ01-NV008",
+          "title": "Automated Software Test Generation and Augmentation for Improved Debloating"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DON26TZ01-NV015",
+          "title": "Advancing Human Modeling Tools for Enhanced Performance and Survivability in Austere Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV016",
+          "title": "Nudging Behaviors for Better Sleep"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV003",
+          "title": "SWiFT: Smart Whole Blood Field Transfusion system"
+        },
+        {
+          "topicCode": "DPA26BZ01-NP001",
+          "title": "Broadening Availability of Regimens for K-9s (BARK) - Open Topic"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV006",
+          "title": "Nanopore Bioelectronics for Next Generation Proteomics"
+        },
+        {
+          "topicCode": "DPA26TZ01-NV001",
+          "title": "MEDICAL SWARM ROBOTICS FOR EXTRACTION AND LIFE-SAVING INTERVENTIONS"
+        },
+        {
+          "topicCode": "HR0011SB20254-15",
+          "title": "Unbiased Behavioral Discovery Platforms"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        }
+      ]
+    },
+    "Cyber/Security/Governance": {
+      "count": 66,
+      "topics": [
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV008",
+          "title": "Runtime Assured Autonomy"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV004",
+          "title": "Enterprise Digital Thread with Mission-Aware Decision Intelligence Platform for DLA"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV006",
+          "title": "AI-Assisted RMF Pre-Adjudication for Research, Development, and Rapid Prototyping Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV006",
+          "title": "High-Gain Directional Low-Frequency Sonobuoy Array"
+        },
+        {
+          "topicCode": "DON26BZ01-NV007",
+          "title": "Test and Alert System for Type 1 Encryption Device Hold-up Batteries (HUB)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV008",
+          "title": "Automated Expeditionary Airfield Assembly"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV010",
+          "title": "E-2D Large Language Model Entity (ELLMENT)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV013",
+          "title": "AI-Assisted Modernization and Optimization of Theater Mission Planning Center (TMPC) Software"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV020",
+          "title": "Auto-Focus Detection Capability for SONAR Systems"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV025",
+          "title": "Leveraging Machine Learning for Advanced Passive Sonar Tracking"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV039",
+          "title": "Reentry Test Body Telemetry Antenna"
+        },
+        {
+          "topicCode": "DON26BZ02-DV051",
+          "title": "DIRECT TO PHASE II: Resonant Cavity Infrared Detector Incorporating an Avalanche Photodiode Active Region"
+        },
+        {
+          "topicCode": "DON26BZ02-DV052",
+          "title": "DIRECT TO PHASE II: Non-tactical Replacement of AN/UYK-43 in a Laboratory Environment"
+        },
+        {
+          "topicCode": "DON26BZ02-DV053",
+          "title": "DIRECT TO PHASE II: Innovative Camera Technology for Advanced, Simultaneous Imaging in the Extended Short Wave and Mid Wave Infrared Bands"
+        },
+        {
+          "topicCode": "DON26BZ02-NV045",
+          "title": "Active Detection of Low-Observable Surface Targets through Electro-Optical Means"
+        },
+        {
+          "topicCode": "DON26BZ02-NV046",
+          "title": "High Frequency Omni-Directional Acoustic Sensor with Open Architecture Telemetry"
+        },
+        {
+          "topicCode": "DON26BZ02-NV047",
+          "title": "Rapid Range Determination of Airborne Targets in Complex Raid Scenarios"
+        },
+        {
+          "topicCode": "DON26BZ02-NV048",
+          "title": "Advanced Techniques for Enhanced Deep-Sea Object Detection and Localization for Towed Mine Countermeasures (MCM) Sonar"
+        },
+        {
+          "topicCode": "DON26BZ02-NV049",
+          "title": "Universal Submersible Logistics Deployment and Stowage Package"
+        },
+        {
+          "topicCode": "DON26BZ02-NV050",
+          "title": "Low-Cost Bottoming Seabed Nodes for Unmanned Underwater Vehicle (UUV) Support"
+        },
+        {
+          "topicCode": "DON26TZ01-NV007",
+          "title": "Novel Computing for Streaming Radio Frequency in Low Size, Weight and Power Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV008",
+          "title": "Automated Software Test Generation and Augmentation for Improved Debloating"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV017",
+          "title": "High Energy Laser Optically Rugged Maritime Beam Director Components & Subassemblies"
+        }
+      ]
+    },
+    "Space": {
+      "count": 54,
+      "topics": [
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "ARM26BX02-NV005",
+          "title": "Multifrequency Position, Navigation, and Timing (PNT) Antenna Solution"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "DAF26BX02-NV500",
+          "title": "Scalable Wide-Field-of-View Electro-Optical Payloads for GEO Space Domain Awareness"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV501",
+          "title": "Commercial-Derived Insights for Novel Tactical Surveillance, Reconnaissance, and Tracking (TacSRT) Capabilities"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV015",
+          "title": "Virtual Reality Model Walkthrough"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV020",
+          "title": "Auto-Focus Detection Capability for SONAR Systems"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV027",
+          "title": "Automated Ice Detection and Polar Navigation Tool (PolarNav)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26BZ01-NV039",
+          "title": "Reentry Test Body Telemetry Antenna"
+        },
+        {
+          "topicCode": "DON26BZ02-NV050",
+          "title": "Low-Cost Bottoming Seabed Nodes for Unmanned Underwater Vehicle (UUV) Support"
+        },
+        {
+          "topicCode": "DON26TZ01-NV006",
+          "title": "Waste Heat Recovery"
+        },
+        {
+          "topicCode": "DON26TZ01-NV007",
+          "title": "Novel Computing for Streaming Radio Frequency in Low Size, Weight and Power Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DON26TZ01-NV013",
+          "title": "Flexible Printed Thermoelectric Cooling Film"
+        },
+        {
+          "topicCode": "DON26TZ01-NV014",
+          "title": "Low Power Seawater Converter for Aircrew Survival"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV008",
+          "title": "TEMPERATURE-HARDENED ELECTRONICS FOR RELIABLE MISSION-CRITICAL APPLICATIONS (THERMAL)"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV009",
+          "title": "AUTOMATED PROCESS FOR CODESIGN OF RADIATION HARDENING AND SECURITY"
+        },
+        {
+          "topicCode": "DPA26TZ01-NV001",
+          "title": "MEDICAL SWARM ROBOTICS FOR EXTRACTION AND LIFE-SAVING INTERVENTIONS"
+        },
+        {
+          "topicCode": "HR0011SB20254-13",
+          "title": "Pulsed High-power Laser Accelerators to Study radiation Hardening (PHLASH)"
+        },
+        {
+          "topicCode": "HR0011SB20254-15",
+          "title": "Unbiased Behavioral Discovery Platforms"
+        },
+        {
+          "topicCode": "OSW26BZ01-DV001",
+          "title": "Establishing Ad-Hoc Distributed Network Across Heterogeneous RF Systems"
+        },
+        {
+          "topicCode": "OSW26BZ01-DV002",
+          "title": "Scalable Tracking of pLEO Constellations and Debris"
+        },
+        {
+          "topicCode": "OSW26BZ02-DV004",
+          "title": "Game-Theoretic AI for Robust Course of Action (COA) Generation and Wargaming"
+        },
+        {
+          "topicCode": "SF254-D1201",
+          "title": "Integrated S&T Insight and Co-Investment Decision Support Platform"
+        },
+        {
+          "topicCode": "SF254-D1204",
+          "title": "Secure Multi-Source Data Fusion Environment for pLEO Constellations"
+        }
+      ]
+    },
+    "RF/Comms/EW": {
+      "count": 57,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "ARM26BX02-NV005",
+          "title": "Multifrequency Position, Navigation, and Timing (PNT) Antenna Solution"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV008",
+          "title": "Runtime Assured Autonomy"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV011",
+          "title": "Three axis stabilized environmentally sealed infrared search and track payload"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV014",
+          "title": "Creating a Mobile L-Band Linear Accelerator (LINAC)"
+        },
+        {
+          "topicCode": "DAF26TZ01-NV004",
+          "title": "Low-Cost, Phased Array Antennas for Collaborative Jamming in sUAS Swarms"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV006",
+          "title": "High-Gain Directional Low-Frequency Sonobuoy Array"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV010",
+          "title": "E-2D Large Language Model Entity (ELLMENT)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV029",
+          "title": "Low Cost Malleable Metastructure Adherents for Maritime Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV033",
+          "title": "Applied Neuroanalytics for Optimization of Naval Training and Operational Readiness"
+        },
+        {
+          "topicCode": "DON26BZ01-NV034",
+          "title": "Effects of Additive Loading on Electromagnetic Properties in 3D Printing"
+        },
+        {
+          "topicCode": "DON26BZ01-NV039",
+          "title": "Reentry Test Body Telemetry Antenna"
+        },
+        {
+          "topicCode": "DON26BZ02-NV049",
+          "title": "Universal Submersible Logistics Deployment and Stowage Package"
+        },
+        {
+          "topicCode": "DON26BZ02-NV050",
+          "title": "Low-Cost Bottoming Seabed Nodes for Unmanned Underwater Vehicle (UUV) Support"
+        },
+        {
+          "topicCode": "DON26TZ01-NV001",
+          "title": "Thermally Tolerant Optical Fire Detectors"
+        },
+        {
+          "topicCode": "DON26TZ01-NV005",
+          "title": "Automatic Cable Tester"
+        },
+        {
+          "topicCode": "DON26TZ01-NV007",
+          "title": "Novel Computing for Streaming Radio Frequency in Low Size, Weight and Power Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV009",
+          "title": "Robust Universal Adaptive Denoising Technology"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV011",
+          "title": "Field Deployable Welding Technologies for In-Situ Repair of Thermoplastic Composites Components on Naval Aviation Platforms"
+        },
+        {
+          "topicCode": "DON26TZ01-NV019",
+          "title": "High Voltage and Current Silicon-Carbide (SiC) Metal-Oxide Semiconductor Field-Effect Transistor (MOSFET) for Fast Turn-On Current Applications"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV005",
+          "title": "Spreaders for Microsystems with Advanced Thermal Resilience (SMART)"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV007",
+          "title": "COMPACT WIDEBAND TUNABLE FILTERS"
+        },
+        {
+          "topicCode": "HR0011SB20254-12",
+          "title": "Assessing Security of Encrypted Messaging Applications (ASEMA)"
+        },
+        {
+          "topicCode": "HR0011SB20254-13",
+          "title": "Pulsed High-power Laser Accelerators to Study radiation Hardening (PHLASH)"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        },
+        {
+          "topicCode": "OSW26BZ01-DV001",
+          "title": "Establishing Ad-Hoc Distributed Network Across Heterogeneous RF Systems"
+        }
+      ]
+    },
+    "Sensing/ISR": {
+      "count": 63,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "DAF26BX02-NV500",
+          "title": "Scalable Wide-Field-of-View Electro-Optical Payloads for GEO Space Domain Awareness"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV001",
+          "title": "Homeland Convoy Counter Drone Operations"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV501",
+          "title": "Commercial-Derived Insights for Novel Tactical Surveillance, Reconnaissance, and Tracking (TacSRT) Capabilities"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV011",
+          "title": "Three axis stabilized environmentally sealed infrared search and track payload"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV001",
+          "title": "Military Working Dog Whole Blood Product or Substitute"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26BZ01-DV044",
+          "title": "DIRECT TO PHASE II: Advanced Damage Criticality Analysis"
+        },
+        {
+          "topicCode": "DON26BZ01-NV003",
+          "title": "High Clutter Virtual Objects for Modeling and Simulation"
+        },
+        {
+          "topicCode": "DON26BZ01-NV004",
+          "title": "Aircraft Formation Flight Control Technology for Heterogeneous Formation Flight"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV006",
+          "title": "High-Gain Directional Low-Frequency Sonobuoy Array"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV020",
+          "title": "Auto-Focus Detection Capability for SONAR Systems"
+        },
+        {
+          "topicCode": "DON26BZ01-NV021",
+          "title": "Robocasting Ceramic Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV024",
+          "title": "3D-Heterogeneously Integrated Photonic (HIP) Imaging Sensor"
+        },
+        {
+          "topicCode": "DON26BZ01-NV025",
+          "title": "Leveraging Machine Learning for Advanced Passive Sonar Tracking"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV027",
+          "title": "Automated Ice Detection and Polar Navigation Tool (PolarNav)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV029",
+          "title": "Low Cost Malleable Metastructure Adherents for Maritime Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV033",
+          "title": "Applied Neuroanalytics for Optimization of Naval Training and Operational Readiness"
+        },
+        {
+          "topicCode": "DON26BZ01-NV037",
+          "title": "Synthetic Alkali Atom Vapor Density for Atom-Based Sensors"
+        },
+        {
+          "topicCode": "DON26BZ02-DV051",
+          "title": "DIRECT TO PHASE II: Resonant Cavity Infrared Detector Incorporating an Avalanche Photodiode Active Region"
+        },
+        {
+          "topicCode": "DON26BZ02-DV053",
+          "title": "DIRECT TO PHASE II: Innovative Camera Technology for Advanced, Simultaneous Imaging in the Extended Short Wave and Mid Wave Infrared Bands"
+        },
+        {
+          "topicCode": "DON26BZ02-NV045",
+          "title": "Active Detection of Low-Observable Surface Targets through Electro-Optical Means"
+        },
+        {
+          "topicCode": "DON26BZ02-NV046",
+          "title": "High Frequency Omni-Directional Acoustic Sensor with Open Architecture Telemetry"
+        },
+        {
+          "topicCode": "DON26BZ02-NV047",
+          "title": "Rapid Range Determination of Airborne Targets in Complex Raid Scenarios"
+        },
+        {
+          "topicCode": "DON26BZ02-NV048",
+          "title": "Advanced Techniques for Enhanced Deep-Sea Object Detection and Localization for Towed Mine Countermeasures (MCM) Sonar"
+        },
+        {
+          "topicCode": "DON26TZ01-NV001",
+          "title": "Thermally Tolerant Optical Fire Detectors"
+        },
+        {
+          "topicCode": "DON26TZ01-NV006",
+          "title": "Waste Heat Recovery"
+        },
+        {
+          "topicCode": "DON26TZ01-NV007",
+          "title": "Novel Computing for Streaming Radio Frequency in Low Size, Weight and Power Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV009",
+          "title": "Robust Universal Adaptive Denoising Technology"
+        }
+      ]
+    },
+    "Materials/Manufacturing": {
+      "count": 45,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-010",
+          "title": "Shelf-Stable Nucleic Acid Synthesis Reagents for Field-Deployable Diagnostics"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV010",
+          "title": "Production of a High Purity Ceramic Powder"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DHA26BZ01-DV005",
+          "title": "Development of Small Molecules with Antifungal Properties for Safe Use in Human Patients (Direct to Phase II)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV001",
+          "title": "Domestic Production of Refractory Powders for Ultra-High Temperature Ceramics and Aerospace Alloys"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV002",
+          "title": "Novel and Highly Efficient Separation Methods for Critical Rare Earth Elements"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-DV041",
+          "title": "DIRECT TO PHASE II: Domestic Production of Zirconium and Hafnium Metal Organic Precursors"
+        },
+        {
+          "topicCode": "DON26BZ01-DV043",
+          "title": "DIRECT TO PHASE II: Highly Loaded Grain in 2.75\" Form Factor"
+        },
+        {
+          "topicCode": "DON26BZ01-NV002",
+          "title": "Integrated Metal Ceramic Matrix for High Strength Steels"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV021",
+          "title": "Robocasting Ceramic Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV028",
+          "title": "Overlay/Bond Coatings that Resist Hot Corrosion in Navy Gas Turbines"
+        },
+        {
+          "topicCode": "DON26BZ01-NV029",
+          "title": "Low Cost Malleable Metastructure Adherents for Maritime Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV030",
+          "title": "Artificial Intelligence and Machine Learning (AI/ML) for Additive Manufacturing (AM)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV034",
+          "title": "Effects of Additive Loading on Electromagnetic Properties in 3D Printing"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26TZ01-NV002",
+          "title": "Modeling for Frontal Polymerization Curing Process"
+        },
+        {
+          "topicCode": "DON26TZ01-NV011",
+          "title": "Field Deployable Welding Technologies for In-Situ Repair of Thermoplastic Composites Components on Naval Aviation Platforms"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DON26TZ01-NV013",
+          "title": "Flexible Printed Thermoelectric Cooling Film"
+        },
+        {
+          "topicCode": "DON26TZ01-NV014",
+          "title": "Low Power Seawater Converter for Aircrew Survival"
+        },
+        {
+          "topicCode": "DON26TZ01-NV017",
+          "title": "High Energy Laser Optically Rugged Maritime Beam Director Components & Subassemblies"
+        },
+        {
+          "topicCode": "DON26TZ01-NV018",
+          "title": "Production of Norbornadiene"
+        },
+        {
+          "topicCode": "DON26TZ02-NV020",
+          "title": "Submarine Top-side Anti-Slip Anti-Foulant"
+        },
+        {
+          "topicCode": "DON26TZ02-NV021",
+          "title": "Colloidal Nanocrystals for Improved Mid-Wave Infrared Imaging"
+        },
+        {
+          "topicCode": "DPA26BZ01-NV002",
+          "title": "Photonic-electronic Panels Integration (PEPI)"
+        },
+        {
+          "topicCode": "DPA26BZ02-DV010",
+          "title": "Low Resource Computing"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV005",
+          "title": "Spreaders for Microsystems with Advanced Thermal Resilience (SMART)"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV008",
+          "title": "TEMPERATURE-HARDENED ELECTRONICS FOR RELIABLE MISSION-CRITICAL APPLICATIONS (THERMAL)"
+        },
+        {
+          "topicCode": "DPA26TZ01-NV001",
+          "title": "MEDICAL SWARM ROBOTICS FOR EXTRACTION AND LIFE-SAVING INTERVENTIONS"
+        },
+        {
+          "topicCode": "SF254-D1207",
+          "title": "Affordable IR Sensors for Proliferated LEO Missile Tracking Constellation"
+        },
+        {
+          "topicCode": "SOC26BZ01-DV002",
+          "title": "IRONWALKER"
+        }
+      ]
+    },
+    "Bio/Medical": {
+      "count": 19,
+      "topics": [
+        {
+          "topicCode": "CBD254-010",
+          "title": "Shelf-Stable Nucleic Acid Synthesis Reagents for Field-Deployable Diagnostics"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "CBD254-012",
+          "title": "Microphysiological systems to Assess Pretreatment Immunogenicity and Efficacy (MAGPIE)"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DHA26BZ01-DV005",
+          "title": "Development of Small Molecules with Antifungal Properties for Safe Use in Human Patients (Direct to Phase II)"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV001",
+          "title": "Military Working Dog Whole Blood Product or Substitute"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV002",
+          "title": "Detection and Treatment of Traumatic Brain Injury in Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV003",
+          "title": "Environmental Exposure Detection Technologies and/or Decontamination Treatments for Military Working Dogs"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV004",
+          "title": "Development of Wearable Device for Detecting Biomarkers and Treating Viral and Bacterial Infections"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26TZ01-NV001",
+          "title": "Thermally Tolerant Optical Fire Detectors"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV003",
+          "title": "SWiFT: Smart Whole Blood Field Transfusion system"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV004",
+          "title": "Extremity Platform for On-demand Surgical Implantation and Tissue Integration with Osteochondral Neogenesis"
+        },
+        {
+          "topicCode": "DPA26BZ01-NP001",
+          "title": "Broadening Availability of Regimens for K-9s (BARK) - Open Topic"
+        },
+        {
+          "topicCode": "DPA26BZ02-NV005",
+          "title": "Spreaders for Microsystems with Advanced Thermal Resilience (SMART)"
+        },
+        {
+          "topicCode": "DPA26TZ01-NV001",
+          "title": "MEDICAL SWARM ROBOTICS FOR EXTRACTION AND LIFE-SAVING INTERVENTIONS"
+        },
+        {
+          "topicCode": "HR0011SB20254-15",
+          "title": "Unbiased Behavioral Discovery Platforms"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        }
+      ]
+    },
+    "Logistics/Operations": {
+      "count": 43,
+      "topics": [
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-011",
+          "title": "OPEN TOPIC - Expeditionary Biologics-on-Demand (BOND)"
+        },
+        {
+          "topicCode": "DAF26BX02-NV501",
+          "title": "Resilient Voice-Enabled Artificial Intelligence Assistant for Autonomous Logistics Command and Control in Contested Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV012",
+          "title": "Bulk growth of  InAsP crystal"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV001",
+          "title": "Domestic Production of Refractory Powders for Ultra-High Temperature Ceramics and Aerospace Alloys"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV002",
+          "title": "Novel and Highly Efficient Separation Methods for Critical Rare Earth Elements"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV004",
+          "title": "Enterprise Digital Thread with Mission-Aware Decision Intelligence Platform for DLA"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV005",
+          "title": "Strengthening Defensive Cybersecurity and Penetration Testing Through Agentic AI and Automation"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV006",
+          "title": "AI-Assisted RMF Pre-Adjudication for Research, Development, and Rapid Prototyping Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV008",
+          "title": "US Based Fixture Development and Manufacturing"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV009",
+          "title": "Weapon System Readiness Program (WSRP)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV008",
+          "title": "Automated Expeditionary Airfield Assembly"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV016",
+          "title": "Superconducting Magnetic Energy Storage (SMES) Power Interfaces"
+        },
+        {
+          "topicCode": "DON26BZ01-NV018",
+          "title": "Lightweight Beaching Ramp for Ships"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV021",
+          "title": "Robocasting Ceramic Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV031",
+          "title": "Tele-Operated/Autonomous Mechatronic Vehicle Kits for Use In Mixed Disaster Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV036",
+          "title": "Solid-Fuel Rotating Detonation Ramjet (SF-RDR) for High-Speed Propulsion"
+        },
+        {
+          "topicCode": "DON26BZ02-NV047",
+          "title": "Rapid Range Determination of Airborne Targets in Complex Raid Scenarios"
+        },
+        {
+          "topicCode": "DON26BZ02-NV049",
+          "title": "Universal Submersible Logistics Deployment and Stowage Package"
+        },
+        {
+          "topicCode": "DON26BZ02-NV050",
+          "title": "Low-Cost Bottoming Seabed Nodes for Unmanned Underwater Vehicle (UUV) Support"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV018",
+          "title": "Production of Norbornadiene"
+        },
+        {
+          "topicCode": "DON26TZ02-NV020",
+          "title": "Submarine Top-side Anti-Slip Anti-Foulant"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        },
+        {
+          "topicCode": "OSW26BZ02-DV003",
+          "title": "Generative AI for Secure Workflow Automation and Compliance"
+        },
+        {
+          "topicCode": "SF254-D1201",
+          "title": "Integrated S&T Insight and Co-Investment Decision Support Platform"
+        },
+        {
+          "topicCode": "SF254-D1207",
+          "title": "Affordable IR Sensors for Proliferated LEO Missile Tracking Constellation"
+        }
+      ]
+    },
+    "Energy/Power": {
+      "count": 70,
+      "topics": [
+        {
+          "topicCode": "A254-P050",
+          "title": "Li-ion 6T Battery Focused Open Topic"
+        },
+        {
+          "topicCode": "ARM26BX01-NP003",
+          "title": "xTech|Phantum Competition"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "ARM26BX02-NV004",
+          "title": "Scalable Agile Manufacturing of Launched Effects"
+        },
+        {
+          "topicCode": "ARM26BX02-NV005",
+          "title": "Multifrequency Position, Navigation, and Timing (PNT) Antenna Solution"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-007",
+          "title": "Integrated Deployable Microsensors for Chemical Detection"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "CBD254-009",
+          "title": "OPEN TOPIC - Tactical CB Visualization"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV002",
+          "title": "Autonomous Leader-Follower UAS Formation for Enhanced Mission Resilience and Reduced Operator Workload"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV003",
+          "title": "Low-Cost Modular Payload Vehicle for Agile Electronic Warfare Swarms with Ground Launch Capability"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV011",
+          "title": "Three axis stabilized environmentally sealed infrared search and track payload"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV014",
+          "title": "Creating a Mobile L-Band Linear Accelerator (LINAC)"
+        },
+        {
+          "topicCode": "DAF26TZ01-NV004",
+          "title": "Low-Cost, Phased Array Antennas for Collaborative Jamming in sUAS Swarms"
+        },
+        {
+          "topicCode": "DHA26BZ01-NV003",
+          "title": "Environmental Exposure Detection Technologies and/or Decontamination Treatments for Military Working Dogs"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV003",
+          "title": "Flameless Ration Heater Alternative (Magnesium-Free)"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV010",
+          "title": "Enhancing Tertiary Manufacturing Capacity Utilization with Secure Data Practices"
+        },
+        {
+          "topicCode": "DMEA254-P001",
+          "title": "RF Frontend Design (RFE) on Gallium Nitride on Silicon (GaN-on-Si) Open Topic"
+        },
+        {
+          "topicCode": "DON26BX01-NP001",
+          "title": "NAVWAR Open Topic for Resilient Wideband RF Photonic Architectures for Assured Communications and PNT in Contested Electromagnetic Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-DV042",
+          "title": "DIRECT TO PHASE II: AI/ML Assisted Field Troubleshooting in Avionics Optical Network"
+        },
+        {
+          "topicCode": "DON26BZ01-NV002",
+          "title": "Integrated Metal Ceramic Matrix for High Strength Steels"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV006",
+          "title": "High-Gain Directional Low-Frequency Sonobuoy Array"
+        },
+        {
+          "topicCode": "DON26BZ01-NV007",
+          "title": "Test and Alert System for Type 1 Encryption Device Hold-up Batteries (HUB)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV009",
+          "title": "Open Architecture for a Low Volume Software Defined Radio (SDR) for Navy Aircraft"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV012",
+          "title": "Optical Power Limiters Countering Frequency Agile Lasers and Dazzlers"
+        },
+        {
+          "topicCode": "DON26BZ01-NV014",
+          "title": "Non-Radio Frequency, Covert Maritime Transceiver"
+        },
+        {
+          "topicCode": "DON26BZ01-NV016",
+          "title": "Superconducting Magnetic Energy Storage (SMES) Power Interfaces"
+        },
+        {
+          "topicCode": "DON26BZ01-NV017",
+          "title": "Bridge Environmental Light Pollution Mitigation and Control"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV024",
+          "title": "3D-Heterogeneously Integrated Photonic (HIP) Imaging Sensor"
+        },
+        {
+          "topicCode": "DON26BZ01-NV025",
+          "title": "Leveraging Machine Learning for Advanced Passive Sonar Tracking"
+        },
+        {
+          "topicCode": "DON26BZ01-NV028",
+          "title": "Overlay/Bond Coatings that Resist Hot Corrosion in Navy Gas Turbines"
+        },
+        {
+          "topicCode": "DON26BZ01-NV029",
+          "title": "Low Cost Malleable Metastructure Adherents for Maritime Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV031",
+          "title": "Tele-Operated/Autonomous Mechatronic Vehicle Kits for Use In Mixed Disaster Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26BZ01-NV037",
+          "title": "Synthetic Alkali Atom Vapor Density for Atom-Based Sensors"
+        },
+        {
+          "topicCode": "DON26BZ01-NV038",
+          "title": "High-power, Long Coherence Length Blue Laser"
+        },
+        {
+          "topicCode": "DON26BZ01-NV039",
+          "title": "Reentry Test Body Telemetry Antenna"
+        },
+        {
+          "topicCode": "DON26BZ02-DV051",
+          "title": "DIRECT TO PHASE II: Resonant Cavity Infrared Detector Incorporating an Avalanche Photodiode Active Region"
+        },
+        {
+          "topicCode": "DON26BZ02-NV045",
+          "title": "Active Detection of Low-Observable Surface Targets through Electro-Optical Means"
+        },
+        {
+          "topicCode": "DON26BZ02-NV046",
+          "title": "High Frequency Omni-Directional Acoustic Sensor with Open Architecture Telemetry"
+        },
+        {
+          "topicCode": "DON26BZ02-NV047",
+          "title": "Rapid Range Determination of Airborne Targets in Complex Raid Scenarios"
+        },
+        {
+          "topicCode": "DON26BZ02-NV048",
+          "title": "Advanced Techniques for Enhanced Deep-Sea Object Detection and Localization for Towed Mine Countermeasures (MCM) Sonar"
+        }
+      ]
+    },
+    "Simulation/Modeling/Test": {
+      "count": 45,
+      "topics": [
+        {
+          "topicCode": "A254-049",
+          "title": "Affordable Ka-Band Metamaterial-Based Electronically Scanned Array Radar for Test and Training"
+        },
+        {
+          "topicCode": "ARM26BX01-NV001",
+          "title": "In Transit Visibility Blockchain"
+        },
+        {
+          "topicCode": "ARM26BX01-NV002",
+          "title": "Modular Payloads for UAS"
+        },
+        {
+          "topicCode": "CBD254-005",
+          "title": "Complex Geometries for Extended Wear Respirators Towards Regenerable Particulate Matter Protection"
+        },
+        {
+          "topicCode": "CBD254-006",
+          "title": "Novel Sampling Tickets for Surface Enhanced Raman Spectroscopy (SERS) of Chemical and Biological (CB) Threat Materials"
+        },
+        {
+          "topicCode": "CBD254-008",
+          "title": "Far Forward Manufacturing of CBRN Sensors"
+        },
+        {
+          "topicCode": "DAF26BX02-NV502",
+          "title": "Project Authentication on the Move (ATOM): Context-Aware Authentication Framework for Austere Environments"
+        },
+        {
+          "topicCode": "DAF26BX02-NV503",
+          "title": "Project Celestial: Multi-Domain Site Selection Framework for Terrestrial and Maritime Spaceport Infrastructure"
+        },
+        {
+          "topicCode": "DAF26BX02-NV504",
+          "title": "Project Able Baker: Maritime Re-purposing of Offshore Infrastructure for Resilient Launch-Vehicle Recovery"
+        },
+        {
+          "topicCode": "DAF26BZ01-DV005",
+          "title": "AI Framework for Multimodal Scene Construction and Data Generation"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV006",
+          "title": "Intelligent Threat Aware Autonomy\u00a0"
+        },
+        {
+          "topicCode": "DAF26BZ01-NV500",
+          "title": "Autonomous Space Cargo Network (ASCN): AI-Driven Logistics Automation and Digital Twin Integration for Space Mobility"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV009",
+          "title": "Rapid Evaluation of low Back and neck impairment to Advance Readiness"
+        },
+        {
+          "topicCode": "DAF26BZ02-DV013",
+          "title": "Modernization of Flash X-Ray Simulated Environments"
+        },
+        {
+          "topicCode": "DLA26BZ02-NV007",
+          "title": "STRIKE AI - AI-Enabled Mission Planning for Defense of Operational Technology Critical Infrastructure"
+        },
+        {
+          "topicCode": "DON26BZ01-DV040",
+          "title": "DIRECT TO PHASE II: Extended Range 10-inch Air Launched Rocket"
+        },
+        {
+          "topicCode": "DON26BZ01-DV044",
+          "title": "DIRECT TO PHASE II: Advanced Damage Criticality Analysis"
+        },
+        {
+          "topicCode": "DON26BZ01-NV003",
+          "title": "High Clutter Virtual Objects for Modeling and Simulation"
+        },
+        {
+          "topicCode": "DON26BZ01-NV005",
+          "title": "Low-Cost Multi-Mission Dip Sonar for Mine Warfare and Anti-submarine Warfare (Inner/Middle Zone)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV011",
+          "title": "Compact Battery Operated Mid-wave Infrared (MWIR) Hyperspectral, High-Definition, Real-Time Video Camera Integrated with Photonic Crystal"
+        },
+        {
+          "topicCode": "DON26BZ01-NV019",
+          "title": "Improved Portable Underway Replenishment (UNREP) Tester/Trainer"
+        },
+        {
+          "topicCode": "DON26BZ01-NV022",
+          "title": "Extremely Wide Band Digital Recording System for Artificial Intelligence/Machine Learning Development"
+        },
+        {
+          "topicCode": "DON26BZ01-NV023",
+          "title": "Risk-Aware Regenerative AI-based Multimodal Visual-Tactical (ISRT) (Observant-AI) \u2013 Monitor, Understand, Alert, and Assist"
+        },
+        {
+          "topicCode": "DON26BZ01-NV026",
+          "title": "Passive-Active Combo System for Unmanned Characterization of Littoral Environments"
+        },
+        {
+          "topicCode": "DON26BZ01-NV027",
+          "title": "Automated Ice Detection and Polar Navigation Tool (PolarNav)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV030",
+          "title": "Artificial Intelligence and Machine Learning (AI/ML) for Additive Manufacturing (AM)"
+        },
+        {
+          "topicCode": "DON26BZ01-NV032",
+          "title": "Automated Assessment and Adaptive Training for Simulated Fire Support Coordination"
+        },
+        {
+          "topicCode": "DON26BZ01-NV033",
+          "title": "Applied Neuroanalytics for Optimization of Naval Training and Operational Readiness"
+        },
+        {
+          "topicCode": "DON26BZ01-NV035",
+          "title": "Integrated Multidisciplinary Design, Analysis, and Optimization Framework for Hypersonic Boost-Glide Weapons"
+        },
+        {
+          "topicCode": "DON26BZ02-NV045",
+          "title": "Active Detection of Low-Observable Surface Targets through Electro-Optical Means"
+        },
+        {
+          "topicCode": "DON26TZ01-NV002",
+          "title": "Modeling for Frontal Polymerization Curing Process"
+        },
+        {
+          "topicCode": "DON26TZ01-NV009",
+          "title": "Robust Universal Adaptive Denoising Technology"
+        },
+        {
+          "topicCode": "DON26TZ01-NV010",
+          "title": "Next Generation Tropical Cyclone Analysis, Forecasting, and Dissemination Tactical Decision Aid Software"
+        },
+        {
+          "topicCode": "DON26TZ01-NV012",
+          "title": "Sensing to Measure and Validate Corrosion in Naval Systems"
+        },
+        {
+          "topicCode": "DON26TZ01-NV015",
+          "title": "Advancing Human Modeling Tools for Enhanced Performance and Survivability in Austere Environments"
+        },
+        {
+          "topicCode": "DON26TZ01-NV016",
+          "title": "Nudging Behaviors for Better Sleep"
+        },
+        {
+          "topicCode": "DPA26BZ01-DV003",
+          "title": "SWiFT: Smart Whole Blood Field Transfusion system"
+        },
+        {
+          "topicCode": "DPA26BZ01-NP001",
+          "title": "Broadening Availability of Regimens for K-9s (BARK) - Open Topic"
+        },
+        {
+          "topicCode": "HR0011SB20254-12",
+          "title": "Assessing Security of Encrypted Messaging Applications (ASEMA)"
+        },
+        {
+          "topicCode": "HR0011SB20254-15",
+          "title": "Unbiased Behavioral Discovery Platforms"
+        },
+        {
+          "topicCode": "HR0011SB20254XL-01",
+          "title": "ALIAS Missionized Autonomy for Emergency Services - SBIR XL"
+        },
+        {
+          "topicCode": "OSW26BZ02-DV004",
+          "title": "Game-Theoretic AI for Robust Course of Action (COA) Generation and Wargaming"
+        },
+        {
+          "topicCode": "SF254-D1206",
+          "title": "Knowledge-Guided Test and Evaluation Frameworks for proliferated Low Earth Orbit Constellations"
+        },
+        {
+          "topicCode": "SF25D-T1201",
+          "title": "Adaptive and Intelligent Space (AIS)"
+        },
+        {
+          "topicCode": "SOC26BZ01-DV002",
+          "title": "IRONWALKER"
+        }
+      ]
+    }
+  }
+}
